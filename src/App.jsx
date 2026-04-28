@@ -1,5 +1,5 @@
 import "./App.css";
-import SnippetList from "./src/SnippetList";
+import SnippetList from "./SnippetList";
 import SnipetForm from "./SnippetForm";
 import SnippetItem from "./SnippetItem";
 import { useState, useEffect } from "react";
