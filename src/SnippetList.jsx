@@ -1,4 +1,4 @@
-import SnippetItem from "../SnippetItem";
+import SnippetItem from "./SnippetItem";
 
 function SnippetList({ snippets, onDeleteSnippet, onCopy }) {
     return (
