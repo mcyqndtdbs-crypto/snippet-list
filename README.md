@@ -1,16 +1,34 @@
-# React + Vite
+# スニペットリスト
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Reactで作成した、自分用のコード・メモ管理アプリです。
 
-Currently, two official plugins are available:
+## 機能
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- スニペットの登録
+- 一覧表示
+- 削除
+- コピー
+- 検索
+- タグ絞り込み
+- localStorageによる保存
 
-## React Compiler
+## 使用技術
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript
+- CSS
+- localStorage
+- Git / GitHub
 
-## Expanding the ESLint configuration
+## 作成目的
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Reactの基礎であるstate管理、props、コンポーネント分割、配列操作、localStorageを学習するために作成しました。
+
+## 学んだこと
+
+- `useState` による状態管理
+- `useEffect` によるlocalStorage保存
+- `map` / `filter` を使った一覧表示と絞り込み
+- コンポーネント分割による設計
+- GitとGitHubを使ったバージョン管理
